@@ -1,0 +1,8 @@
+## Requirements
+
+| Technology   
+| -------------
+| Python       
+| Pandas       
+| Matplotlib   
+| CSV                             
